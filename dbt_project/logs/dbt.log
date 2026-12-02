@@ -1,0 +1,1720 @@
+[0m17:38:32.405815 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEDD5EBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEC1B8380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEC1B8440>]}
+
+
+============================== 17:38:32.415208 | 7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49 ==============================
+[0m17:38:32.415208 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:38:32.416206 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'invocation_command': 'dbt snapshot --profiles-dir .', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\harsh\\Desktop\\Seanergy\\Day19\\retail-ai-data-pipeline\\dbt_project\\logs'}
+[0m17:38:32.988856 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEB9EF380>]}
+[0m17:38:33.159736 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEDCF6AE0>]}
+[0m17:38:33.186326 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:38:33.897763 [debug] [MainThread]: checksum: d6ac38b2265a08b484678bb70582caba86f55cb391d5558e2105ce993e74482b, vars: {}, profile: retail_ai_elt, target: dev, version: 1.12.7
+[0m17:38:33.899989 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m17:38:33.900989 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEDD85A00>]}
+[0m17:38:38.855713 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `relationships` defined on 'fact_orders' in
+package 'retail_ai_elt' (models\marts\schema.yml). Arguments to generic tests
+should be nested under the `arguments` property.
+[0m17:38:38.857305 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEEB9C3E0>]}
+[0m17:38:39.146732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEED37830>]}
+[0m17:38:39.292481 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:38:39.341850 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:38:39.420923 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:38:39.457303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECF00B9760>]}
+[0m17:38:39.457303 [info ] [MainThread]: Found 4 models, 1 snapshot, 8 data tests, 2 sources, 512 macros
+[0m17:38:39.458312 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEEA8C710>]}
+[0m17:38:39.460817 [info ] [MainThread]: 
+[0m17:38:39.464197 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:38:39.465312 [info ] [MainThread]: 
+[0m17:38:39.466320 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:38:39.467340 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse'
+[0m17:38:43.634778 [debug] [ThreadPool]: Using duckdb connection "list_warehouse"
+[0m17:38:43.635778 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"warehouse"'
+    
+  
+  
+[0m17:38:43.635778 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:38:43.927330 [debug] [ThreadPool]: SQL status: OK in 0.292 seconds
+[0m17:38:43.930353 [debug] [ThreadPool]: On list_warehouse: Close
+[0m17:38:43.932868 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now create_warehouse_main)
+[0m17:38:43.933868 [debug] [ThreadPool]: Creating schema "database: "warehouse"
+schema: "main"
+"
+[0m17:38:43.941958 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:38:43.942957 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='warehouse'
+        and type != 'duckdb'
+    
+  
+[0m17:38:43.942957 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:38:43.946426 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m17:38:43.947437 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:38:43.948533 [debug] [ThreadPool]: On create_warehouse_main: BEGIN
+[0m17:38:43.949018 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:38:43.949018 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:38:43.950031 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+    
+        create schema if not exists "warehouse"."main"
+    
+[0m17:38:43.951030 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:38:43.952028 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:38:43.952028 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:38:43.953234 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:38:43.953234 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:38:43.954191 [debug] [ThreadPool]: On create_warehouse_main: Close
+[0m17:38:43.959079 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m17:38:43.965079 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:38:43.965079 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m17:38:43.966080 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:38:43.966080 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:38:43.967083 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:38:43.967597 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m17:38:43.984595 [debug] [ThreadPool]: SQL status: OK in 0.017 seconds
+[0m17:38:43.986594 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m17:38:43.987594 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m17:38:43.988595 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEFFFF950>]}
+[0m17:38:43.989690 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:38:43.989690 [debug] [MainThread]: On master: BEGIN
+[0m17:38:43.989690 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:38:43.990694 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:38:43.990694 [debug] [MainThread]: On master: COMMIT
+[0m17:38:43.990694 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:38:43.990694 [debug] [MainThread]: On master: COMMIT
+[0m17:38:43.991692 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:38:43.991692 [debug] [MainThread]: On master: Close
+[0m17:38:44.003022 [debug] [Thread-1 (]: Began running node snapshot.retail_ai_elt.snap_customers
+[0m17:38:44.004025 [info ] [Thread-1 (]: 1 of 1 START snapshot main.snap_customers ...................................... [RUN]
+[0m17:38:44.004025 [debug] [Thread-1 (]: Acquiring new duckdb connection 'snapshot.retail_ai_elt.snap_customers'
+[0m17:38:44.005196 [debug] [Thread-1 (]: Began compiling node snapshot.retail_ai_elt.snap_customers
+[0m17:38:44.010298 [debug] [Thread-1 (]: Writing injected SQL for node "snapshot.retail_ai_elt.snap_customers"
+[0m17:38:44.015053 [debug] [Thread-1 (]: Began executing node snapshot.retail_ai_elt.snap_customers
+[0m17:38:44.017875 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:38:44.017875 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+select database_name, type from duckdb_databases()
+[0m17:38:44.018887 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:38:44.019886 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:38:44.021885 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:38:44.022884 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:38:44.039610 [debug] [Thread-1 (]: SQL status: OK in 0.017 seconds
+[0m17:38:44.120719 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:38:44.120719 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+DESCRIBE (select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(updated_at as varchar ), '')
+        ) as dbt_scd_id,
+        updated_at as dbt_updated_at,
+        updated_at as dbt_valid_from,
+        
+  
+  coalesce(nullif(updated_at, updated_at), null)
+  as dbt_valid_to
+from (
+        
+
+SELECT * FROM "warehouse"."main"."stg_customers"
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+)
+[0m17:38:44.143404 [debug] [Thread-1 (]: DuckDB adapter: duckdb error: Catalog Error: Table with name stg_customers does not exist!
+Did you mean "raw_customers"?
+
+LINE 19: SELECT * FROM "warehouse"."main"."stg_customers"
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m17:38:44.144506 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+DESCRIBE (select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(updated_at as varchar ), '')
+        ) as dbt_scd_id,
+        updated_at as dbt_updated_at,
+        updated_at as dbt_valid_from,
+        
+  
+  coalesce(nullif(updated_at, updated_at), null)
+  as dbt_valid_to
+from (
+        
+
+SELECT * FROM "warehouse"."main"."stg_customers"
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+)
+[0m17:38:44.145672 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m17:38:44.146685 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: Close
+[0m17:38:44.284744 [debug] [Thread-1 (]: Runtime Error in snapshot snap_customers (snapshots\snap_customers.sql)
+  Catalog Error: Table with name stg_customers does not exist!
+  Did you mean "raw_customers"?
+  
+  LINE 19: SELECT * FROM "warehouse"."main"."stg_customers"
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m17:38:44.287222 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7c15b6ea-7cdf-4733-9ec8-5ae4cd1e8c49', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEEE2BC80>]}
+[0m17:38:44.288283 [error] [Thread-1 (]: 1 of 1 ERROR snapshotting main.snap_customers .................................. [[31mERROR[0m in 0.28s]
+[0m17:38:44.289284 [debug] [Thread-1 (]: Finished running node snapshot.retail_ai_elt.snap_customers
+[0m17:38:44.290232 [debug] [Thread-7 (]: Marking all children of 'snapshot.retail_ai_elt.snap_customers' to be skipped because of status 'error'.  Reason: Runtime Error in snapshot snap_customers (snapshots\snap_customers.sql)
+  Catalog Error: Table with name stg_customers does not exist!
+  Did you mean "raw_customers"?
+  
+  LINE 19: SELECT * FROM "warehouse"."main"."stg_customers"
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^.
+[0m17:38:44.292230 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:38:44.292736 [debug] [MainThread]: On master: BEGIN
+[0m17:38:44.292736 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:38:44.293750 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:38:44.293750 [debug] [MainThread]: On master: COMMIT
+[0m17:38:44.293750 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:38:44.293750 [debug] [MainThread]: On master: COMMIT
+[0m17:38:44.295747 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:38:44.295747 [debug] [MainThread]: On master: Close
+[0m17:38:44.296746 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:38:44.296746 [debug] [MainThread]: Connection 'create_warehouse_main' was properly closed.
+[0m17:38:44.297748 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m17:38:44.297748 [debug] [MainThread]: Connection 'snapshot.retail_ai_elt.snap_customers' was properly closed.
+[0m17:38:44.297748 [info ] [MainThread]: 
+[0m17:38:44.298749 [info ] [MainThread]: Finished running 1 snapshot in 0 hours 0 minutes and 4.83 seconds (4.83s).
+[0m17:38:44.299746 [debug] [MainThread]: Command end result
+[0m17:38:44.499255 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:38:44.502734 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:38:44.504737 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:38:44.532371 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\run_results.json
+[0m17:38:44.532371 [info ] [MainThread]: 
+[0m17:38:44.533381 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m17:38:44.534380 [info ] [MainThread]: 
+[0m17:38:44.535381 [error] [MainThread]: [[31mERROR[0m]: in snapshot snap_customers (snapshots\snap_customers.sql)
+[0m17:38:44.535381 [error] [MainThread]:   Runtime Error in snapshot snap_customers (snapshots\snap_customers.sql)
+  Catalog Error: Table with name stg_customers does not exist!
+  Did you mean "raw_customers"?
+  
+  LINE 19: SELECT * FROM "warehouse"."main"."stg_customers"
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m17:38:44.536381 [info ] [MainThread]: 
+[0m17:38:44.537382 [info ] [MainThread]:   compiled code at target\compiled\retail_ai_elt\snapshots\snap_customers.sql\snap_customers.sql
+[0m17:38:44.537382 [info ] [MainThread]: 
+[0m17:38:44.538380 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m17:38:44.539381 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m17:38:44.540381 [debug] [MainThread]: Command `dbt snapshot` failed at 17:38:44.540381 after 12.42 seconds
+[0m17:38:44.541381 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEBDE4C20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEDB68DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECEBA73470>]}
+[0m17:38:44.541381 [debug] [MainThread]: Flushing usage events
+[0m17:38:46.281878 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:39:24.164065 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA3BC2630>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA5E81250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA5E81220>]}
+
+
+============================== 17:39:24.171396 | 71806c0a-8c65-463a-9383-a8685795df62 ==============================
+[0m17:39:24.171396 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:39:24.172431 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --select staging --profiles-dir .', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\harsh\\Desktop\\Seanergy\\Day19\\retail-ai-data-pipeline\\dbt_project\\logs'}
+[0m17:39:24.796017 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA89D1970>]}
+[0m17:39:25.047122 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA6947050>]}
+[0m17:39:25.052130 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:39:25.440859 [debug] [MainThread]: checksum: d6ac38b2265a08b484678bb70582caba86f55cb391d5558e2105ce993e74482b, vars: {}, profile: retail_ai_elt, target: dev, version: 1.12.7
+[0m17:39:25.821782 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:39:25.821782 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:39:25.822784 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:39:25.839555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA88EC320>]}
+[0m17:39:26.149901 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:39:26.155328 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:39:26.209166 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:39:26.235397 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA8F75610>]}
+[0m17:39:26.236873 [info ] [MainThread]: Found 4 models, 1 snapshot, 8 data tests, 2 sources, 512 macros
+[0m17:39:26.237888 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA8D0D010>]}
+[0m17:39:26.241887 [info ] [MainThread]: 
+[0m17:39:26.241887 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:39:26.244116 [info ] [MainThread]: 
+[0m17:39:26.245570 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:39:26.255631 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse'
+[0m17:39:26.388677 [debug] [ThreadPool]: Using duckdb connection "list_warehouse"
+[0m17:39:26.389677 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"warehouse"'
+    
+  
+  
+[0m17:39:26.390290 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:39:26.453101 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m17:39:26.454075 [debug] [ThreadPool]: On list_warehouse: Close
+[0m17:39:26.455973 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now create_warehouse_main)
+[0m17:39:26.455973 [debug] [ThreadPool]: Creating schema "database: "warehouse"
+schema: "main"
+"
+[0m17:39:26.470124 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:26.471126 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='warehouse'
+        and type != 'duckdb'
+    
+  
+[0m17:39:26.471126 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:39:26.474126 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m17:39:26.476128 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:26.476128 [debug] [ThreadPool]: On create_warehouse_main: BEGIN
+[0m17:39:26.477126 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:39:26.478125 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:26.478642 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+    
+        create schema if not exists "warehouse"."main"
+    
+[0m17:39:26.479752 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:39:26.480750 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:39:26.481744 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:26.482463 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:39:26.483303 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:39:26.483303 [debug] [ThreadPool]: On create_warehouse_main: Close
+[0m17:39:26.486421 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m17:39:26.493404 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:39:26.494007 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m17:39:26.494007 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:39:26.496022 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:39:26.496022 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:39:26.496022 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m17:39:26.511016 [debug] [ThreadPool]: SQL status: OK in 0.014 seconds
+[0m17:39:26.513018 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m17:39:26.515019 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m17:39:26.517029 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA3D9F860>]}
+[0m17:39:26.517029 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:26.518036 [debug] [MainThread]: On master: BEGIN
+[0m17:39:26.518036 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:39:26.518036 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:39:26.519367 [debug] [MainThread]: On master: COMMIT
+[0m17:39:26.519367 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:26.520142 [debug] [MainThread]: On master: COMMIT
+[0m17:39:26.521137 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:39:26.521137 [debug] [MainThread]: On master: Close
+[0m17:39:26.528868 [debug] [Thread-1 (]: Began running node model.retail_ai_elt.stg_customers
+[0m17:39:26.529381 [debug] [Thread-2 (]: Began running node model.retail_ai_elt.stg_orders
+[0m17:39:26.530394 [info ] [Thread-1 (]: 1 of 2 START sql view model main.stg_customers ................................. [RUN]
+[0m17:39:26.531907 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.retail_ai_elt.stg_customers'
+[0m17:39:26.530394 [info ] [Thread-2 (]: 2 of 2 START sql view model main.stg_orders .................................... [RUN]
+[0m17:39:26.532925 [debug] [Thread-1 (]: Began compiling node model.retail_ai_elt.stg_customers
+[0m17:39:26.533918 [debug] [Thread-2 (]: Acquiring new duckdb connection 'model.retail_ai_elt.stg_orders'
+[0m17:39:26.543440 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail_ai_elt.stg_customers"
+[0m17:39:26.544439 [debug] [Thread-2 (]: Began compiling node model.retail_ai_elt.stg_orders
+[0m17:39:26.550019 [debug] [Thread-2 (]: Writing injected SQL for node "model.retail_ai_elt.stg_orders"
+[0m17:39:26.553157 [debug] [Thread-1 (]: Began executing node model.retail_ai_elt.stg_customers
+[0m17:39:26.554686 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.stg_customers"
+[0m17:39:26.556220 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_customers"} */
+select database_name, type from duckdb_databases()
+[0m17:39:26.557762 [debug] [Thread-2 (]: Began executing node model.retail_ai_elt.stg_orders
+[0m17:39:26.558272 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:39:26.565605 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m17:39:26.568602 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.stg_customers"
+[0m17:39:26.569630 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_customers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:39:26.583688 [debug] [Thread-1 (]: SQL status: OK in 0.014 seconds
+[0m17:39:26.643408 [debug] [Thread-2 (]: Writing runtime sql for node "model.retail_ai_elt.stg_orders"
+[0m17:39:26.646410 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail_ai_elt.stg_customers"
+[0m17:39:26.652436 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.stg_customers"
+[0m17:39:26.652436 [debug] [Thread-2 (]: Using duckdb connection "model.retail_ai_elt.stg_orders"
+[0m17:39:26.653447 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: BEGIN
+[0m17:39:26.653447 [debug] [Thread-2 (]: On model.retail_ai_elt.stg_orders: BEGIN
+[0m17:39:26.654455 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m17:39:26.655459 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:39:26.656460 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.stg_customers"
+[0m17:39:26.657478 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_customers"} */
+
+  
+  create view "warehouse"."main"."stg_customers__dbt_tmp" as (
+    SELECT
+    customer_id,
+    masked_name,
+    email_hash,
+    phone_hash,
+    city,
+    tier,
+    CAST(updated_at AS TIMESTAMP) AS updated_at
+FROM "warehouse"."main"."raw_customers"
+  );
+
+[0m17:39:26.657478 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m17:39:26.658469 [debug] [Thread-2 (]: Using duckdb connection "model.retail_ai_elt.stg_orders"
+[0m17:39:26.659468 [debug] [Thread-2 (]: On model.retail_ai_elt.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_orders"} */
+
+  
+  create view "warehouse"."main"."stg_orders__dbt_tmp" as (
+    SELECT
+    order_id,
+    customer_id,
+    TRIM(product_name) AS product_name,
+    TRIM(category) AS category,
+    CAST(amount AS DECIMAL(10,2)) AS amount,
+    CAST(order_date AS DATE) AS order_date,
+    UPPER(status) AS status
+FROM "warehouse"."main"."raw_orders"
+WHERE order_id IS NOT NULL
+  );
+
+[0m17:39:26.661513 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:39:26.669530 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.stg_customers"
+[0m17:39:26.670727 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_customers"} */
+alter view "warehouse"."main"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m17:39:26.670727 [debug] [Thread-2 (]: SQL status: OK in 0.011 seconds
+[0m17:39:26.673540 [debug] [Thread-2 (]: Using duckdb connection "model.retail_ai_elt.stg_orders"
+[0m17:39:26.674525 [debug] [Thread-2 (]: On model.retail_ai_elt.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_orders"} */
+alter view "warehouse"."main"."stg_orders__dbt_tmp" rename to "stg_orders"
+[0m17:39:26.677751 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m17:39:26.677751 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m17:39:26.697801 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: COMMIT
+[0m17:39:26.699142 [debug] [Thread-2 (]: On model.retail_ai_elt.stg_orders: COMMIT
+[0m17:39:26.699142 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.stg_customers"
+[0m17:39:26.700149 [debug] [Thread-2 (]: Using duckdb connection "model.retail_ai_elt.stg_orders"
+[0m17:39:26.700149 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: COMMIT
+[0m17:39:26.701159 [debug] [Thread-2 (]: On model.retail_ai_elt.stg_orders: COMMIT
+[0m17:39:26.708563 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m17:39:26.715783 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.stg_customers"
+[0m17:39:26.716777 [debug] [Thread-2 (]: SQL status: OK in 0.014 seconds
+[0m17:39:26.716777 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_customers"} */
+
+      drop view if exists "warehouse"."main"."stg_customers__dbt_backup" cascade
+    
+[0m17:39:26.719796 [debug] [Thread-2 (]: Using duckdb connection "model.retail_ai_elt.stg_orders"
+[0m17:39:26.720797 [debug] [Thread-2 (]: On model.retail_ai_elt.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.stg_orders"} */
+
+      drop view if exists "warehouse"."main"."stg_orders__dbt_backup" cascade
+    
+[0m17:39:26.721785 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m17:39:26.722786 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:39:26.725796 [debug] [Thread-2 (]: On model.retail_ai_elt.stg_orders: Close
+[0m17:39:26.728790 [debug] [Thread-1 (]: On model.retail_ai_elt.stg_customers: Close
+[0m17:39:26.733619 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA888D910>]}
+[0m17:39:26.734774 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '71806c0a-8c65-463a-9383-a8685795df62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA8A2CA40>]}
+[0m17:39:26.735287 [info ] [Thread-2 (]: 2 of 2 OK created sql view model main.stg_orders ............................... [[32mOK[0m in 0.20s]
+[0m17:39:26.737297 [debug] [Thread-2 (]: Finished running node model.retail_ai_elt.stg_orders
+[0m17:39:26.736301 [info ] [Thread-1 (]: 1 of 2 OK created sql view model main.stg_customers ............................ [[32mOK[0m in 0.20s]
+[0m17:39:26.738299 [debug] [Thread-1 (]: Finished running node model.retail_ai_elt.stg_customers
+[0m17:39:26.740504 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:26.740504 [debug] [MainThread]: On master: BEGIN
+[0m17:39:26.740504 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:39:26.742012 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:39:26.742012 [debug] [MainThread]: On master: COMMIT
+[0m17:39:26.742012 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:26.742012 [debug] [MainThread]: On master: COMMIT
+[0m17:39:26.743024 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:39:26.744024 [debug] [MainThread]: On master: Close
+[0m17:39:26.745021 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:39:26.745021 [debug] [MainThread]: Connection 'create_warehouse_main' was properly closed.
+[0m17:39:26.746029 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m17:39:26.746029 [debug] [MainThread]: Connection 'model.retail_ai_elt.stg_customers' was properly closed.
+[0m17:39:26.746029 [debug] [MainThread]: Connection 'model.retail_ai_elt.stg_orders' was properly closed.
+[0m17:39:26.747019 [info ] [MainThread]: 
+[0m17:39:26.748025 [info ] [MainThread]: Finished running 2 view models in 0 hours 0 minutes and 0.50 seconds (0.50s).
+[0m17:39:26.749023 [debug] [MainThread]: Command end result
+[0m17:39:26.818705 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:39:26.822706 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:39:26.828114 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:39:26.840181 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\run_results.json
+[0m17:39:26.841824 [info ] [MainThread]: 
+[0m17:39:26.841824 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:39:26.843224 [info ] [MainThread]: 
+[0m17:39:26.845236 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+[0m17:39:26.886296 [debug] [MainThread]: Command `dbt run` succeeded at 17:39:26.886296 after 3.17 seconds
+[0m17:39:26.888292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA3BC2630>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA53A1F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EFA53A3920>]}
+[0m17:39:26.889292 [debug] [MainThread]: Flushing usage events
+[0m17:39:29.633351 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:39:39.915922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE5D01730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE1DE09B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE40DB920>]}
+
+
+============================== 17:39:39.920933 | 82333793-34fc-42c6-b27a-d6870a31c283 ==============================
+[0m17:39:39.920933 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:39:39.922109 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt snapshot --profiles-dir .', 'log_path': 'C:\\Users\\harsh\\Desktop\\Seanergy\\Day19\\retail-ai-data-pipeline\\dbt_project\\logs'}
+[0m17:39:40.287075 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '82333793-34fc-42c6-b27a-d6870a31c283', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE17FCDA0>]}
+[0m17:39:40.475164 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '82333793-34fc-42c6-b27a-d6870a31c283', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE3A48860>]}
+[0m17:39:40.480686 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:39:40.756808 [debug] [MainThread]: checksum: d6ac38b2265a08b484678bb70582caba86f55cb391d5558e2105ce993e74482b, vars: {}, profile: retail_ai_elt, target: dev, version: 1.12.7
+[0m17:39:40.953027 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:39:40.954028 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:39:40.954028 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:39:40.964851 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '82333793-34fc-42c6-b27a-d6870a31c283', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE5D6EF60>]}
+[0m17:39:41.158384 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:39:41.162649 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:39:41.201041 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:39:41.221779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '82333793-34fc-42c6-b27a-d6870a31c283', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE682A780>]}
+[0m17:39:41.223171 [info ] [MainThread]: Found 4 models, 1 snapshot, 8 data tests, 2 sources, 512 macros
+[0m17:39:41.225178 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '82333793-34fc-42c6-b27a-d6870a31c283', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE6876510>]}
+[0m17:39:41.228182 [info ] [MainThread]: 
+[0m17:39:41.230179 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:39:41.230179 [info ] [MainThread]: 
+[0m17:39:41.231721 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:39:41.232730 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse'
+[0m17:39:41.321304 [debug] [ThreadPool]: Using duckdb connection "list_warehouse"
+[0m17:39:41.321304 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"warehouse"'
+    
+  
+  
+[0m17:39:41.321304 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:39:41.395370 [debug] [ThreadPool]: SQL status: OK in 0.073 seconds
+[0m17:39:41.396371 [debug] [ThreadPool]: On list_warehouse: Close
+[0m17:39:41.397370 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now create_warehouse_main)
+[0m17:39:41.398371 [debug] [ThreadPool]: Creating schema "database: "warehouse"
+schema: "main"
+"
+[0m17:39:41.406882 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:41.406882 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='warehouse'
+        and type != 'duckdb'
+    
+  
+[0m17:39:41.406882 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:39:41.408884 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:39:41.409883 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:41.410882 [debug] [ThreadPool]: On create_warehouse_main: BEGIN
+[0m17:39:41.411890 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:39:41.411890 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:41.412883 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+    
+        create schema if not exists "warehouse"."main"
+    
+[0m17:39:41.412883 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:39:41.413882 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:39:41.414882 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:39:41.414882 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:39:41.414882 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:39:41.415883 [debug] [ThreadPool]: On create_warehouse_main: Close
+[0m17:39:41.420926 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m17:39:41.425894 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:39:41.425894 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m17:39:41.425894 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:39:41.427891 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:39:41.427891 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:39:41.427891 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m17:39:41.436022 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m17:39:41.440635 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m17:39:41.441736 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m17:39:41.443645 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '82333793-34fc-42c6-b27a-d6870a31c283', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE6E45FA0>]}
+[0m17:39:41.444645 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:41.444645 [debug] [MainThread]: On master: BEGIN
+[0m17:39:41.445648 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:39:41.446649 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:39:41.446649 [debug] [MainThread]: On master: COMMIT
+[0m17:39:41.446649 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:41.447645 [debug] [MainThread]: On master: COMMIT
+[0m17:39:41.447645 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:39:41.447645 [debug] [MainThread]: On master: Close
+[0m17:39:41.454101 [debug] [Thread-1 (]: Began running node snapshot.retail_ai_elt.snap_customers
+[0m17:39:41.454101 [info ] [Thread-1 (]: 1 of 1 START snapshot main.snap_customers ...................................... [RUN]
+[0m17:39:41.455608 [debug] [Thread-1 (]: Acquiring new duckdb connection 'snapshot.retail_ai_elt.snap_customers'
+[0m17:39:41.455608 [debug] [Thread-1 (]: Began compiling node snapshot.retail_ai_elt.snap_customers
+[0m17:39:41.462131 [debug] [Thread-1 (]: Writing injected SQL for node "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.463129 [debug] [Thread-1 (]: Began executing node snapshot.retail_ai_elt.snap_customers
+[0m17:39:41.464483 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.464483 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+select database_name, type from duckdb_databases()
+[0m17:39:41.465498 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:39:41.466496 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:39:41.468515 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.468515 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:39:41.486111 [debug] [Thread-1 (]: SQL status: OK in 0.017 seconds
+[0m17:39:41.549917 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.550906 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+DESCRIBE (select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(updated_at as varchar ), '')
+        ) as dbt_scd_id,
+        updated_at as dbt_updated_at,
+        updated_at as dbt_valid_from,
+        
+  
+  coalesce(nullif(updated_at, updated_at), null)
+  as dbt_valid_to
+from (
+        
+
+SELECT * FROM "warehouse"."main"."stg_customers"
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+)
+[0m17:39:41.572068 [debug] [Thread-1 (]: SQL status: OK in 0.021 seconds
+[0m17:39:41.580069 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.580069 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+DESCRIBE (select * from (
+        select now()::timestamp as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+)
+[0m17:39:41.583761 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:39:41.584770 [debug] [Thread-1 (]: Writing runtime sql for node "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.586770 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.586770 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: BEGIN
+[0m17:39:41.587604 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:39:41.588614 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.588614 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "snapshot.retail_ai_elt.snap_customers"} */
+
+      
+    
+
+    create  table
+      "warehouse"."main"."snap_customers"
+  
+    
+    as (
+      
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(updated_at as varchar ), '')
+        ) as dbt_scd_id,
+        updated_at as dbt_updated_at,
+        updated_at as dbt_valid_from,
+        
+  
+  coalesce(nullif(updated_at, updated_at), null)
+  as dbt_valid_to
+from (
+        
+
+SELECT * FROM "warehouse"."main"."stg_customers"
+    ) sbq
+
+
+
+    );
+    
+  
+  
+[0m17:39:41.617458 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m17:39:41.632990 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: COMMIT
+[0m17:39:41.633990 [debug] [Thread-1 (]: Using duckdb connection "snapshot.retail_ai_elt.snap_customers"
+[0m17:39:41.633990 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: COMMIT
+[0m17:39:41.637466 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:39:41.639870 [debug] [Thread-1 (]: On snapshot.retail_ai_elt.snap_customers: Close
+[0m17:39:41.642882 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '82333793-34fc-42c6-b27a-d6870a31c283', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE17CFF50>]}
+[0m17:39:41.643905 [info ] [Thread-1 (]: 1 of 1 OK snapshotted main.snap_customers ...................................... [[32mOK[0m in 0.19s]
+[0m17:39:41.644878 [debug] [Thread-1 (]: Finished running node snapshot.retail_ai_elt.snap_customers
+[0m17:39:41.646878 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:41.647906 [debug] [MainThread]: On master: BEGIN
+[0m17:39:41.647906 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:39:41.648875 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:39:41.648875 [debug] [MainThread]: On master: COMMIT
+[0m17:39:41.648875 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:39:41.648875 [debug] [MainThread]: On master: COMMIT
+[0m17:39:41.649889 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:39:41.649889 [debug] [MainThread]: On master: Close
+[0m17:39:41.650890 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:39:41.650890 [debug] [MainThread]: Connection 'create_warehouse_main' was properly closed.
+[0m17:39:41.650890 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m17:39:41.650890 [debug] [MainThread]: Connection 'snapshot.retail_ai_elt.snap_customers' was properly closed.
+[0m17:39:41.650890 [info ] [MainThread]: 
+[0m17:39:41.650890 [info ] [MainThread]: Finished running 1 snapshot in 0 hours 0 minutes and 0.42 seconds (0.42s).
+[0m17:39:41.652401 [debug] [MainThread]: Command end result
+[0m17:39:41.702636 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:39:41.705766 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:39:41.708761 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:39:41.719673 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\run_results.json
+[0m17:39:41.719673 [info ] [MainThread]: 
+[0m17:39:41.720828 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:39:41.721838 [info ] [MainThread]: 
+[0m17:39:41.723836 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m17:39:41.724935 [debug] [MainThread]: Command `dbt snapshot` succeeded at 17:39:41.724935 after 1.99 seconds
+[0m17:39:41.724935 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE1DE09B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE3E4ED80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023DE5D6E690>]}
+[0m17:39:41.724935 [debug] [MainThread]: Flushing usage events
+[0m17:39:43.315799 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:40:08.520893 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016752429790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016754E3D9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016754E3FD10>]}
+
+
+============================== 17:40:08.533315 | 37765e5e-32c1-44c8-b6fd-ac9eac7bfdae ==============================
+[0m17:40:08.533315 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:40:08.534310 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run --select marts --profiles-dir .', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\harsh\\Desktop\\Seanergy\\Day19\\retail-ai-data-pipeline\\dbt_project\\logs'}
+[0m17:40:09.224840 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001675252EBD0>]}
+[0m17:40:09.483427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000167572CE120>]}
+[0m17:40:09.490420 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:40:09.973790 [debug] [MainThread]: checksum: d6ac38b2265a08b484678bb70582caba86f55cb391d5558e2105ce993e74482b, vars: {}, profile: retail_ai_elt, target: dev, version: 1.12.7
+[0m17:40:10.488095 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:40:10.489111 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:40:10.490108 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:40:10.517031 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001675739EC30>]}
+[0m17:40:10.940838 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:40:10.944839 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:40:10.997618 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:40:11.030083 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000167578AC530>]}
+[0m17:40:11.030083 [info ] [MainThread]: Found 4 models, 1 snapshot, 8 data tests, 2 sources, 512 macros
+[0m17:40:11.031596 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001675739F110>]}
+[0m17:40:11.033613 [info ] [MainThread]: 
+[0m17:40:11.034611 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:40:11.034611 [info ] [MainThread]: 
+[0m17:40:11.035610 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:40:11.040622 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse'
+[0m17:40:11.119497 [debug] [ThreadPool]: Using duckdb connection "list_warehouse"
+[0m17:40:11.119497 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"warehouse"'
+    
+  
+  
+[0m17:40:11.120495 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:40:11.184732 [debug] [ThreadPool]: SQL status: OK in 0.064 seconds
+[0m17:40:11.185744 [debug] [ThreadPool]: On list_warehouse: Close
+[0m17:40:11.186748 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now create_warehouse_main)
+[0m17:40:11.186748 [debug] [ThreadPool]: Creating schema "database: "warehouse"
+schema: "main"
+"
+[0m17:40:11.196019 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:40:11.196019 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='warehouse'
+        and type != 'duckdb'
+    
+  
+[0m17:40:11.197112 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:40:11.198106 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:40:11.199106 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:40:11.200100 [debug] [ThreadPool]: On create_warehouse_main: BEGIN
+[0m17:40:11.200100 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:40:11.201057 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:40:11.201057 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+    
+        create schema if not exists "warehouse"."main"
+    
+[0m17:40:11.202020 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:40:11.202020 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:40:11.202020 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m17:40:11.202020 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m17:40:11.203613 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:40:11.203613 [debug] [ThreadPool]: On create_warehouse_main: Close
+[0m17:40:11.205632 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m17:40:11.210629 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:40:11.210629 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m17:40:11.211667 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:40:11.212662 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:40:11.212662 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:40:11.212662 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m17:40:11.219803 [debug] [ThreadPool]: SQL status: OK in 0.006 seconds
+[0m17:40:11.221717 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m17:40:11.222723 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m17:40:11.223800 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000167526067B0>]}
+[0m17:40:11.224757 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:11.224757 [debug] [MainThread]: On master: BEGIN
+[0m17:40:11.225731 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:40:11.226795 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:40:11.226795 [debug] [MainThread]: On master: COMMIT
+[0m17:40:11.227811 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:11.227811 [debug] [MainThread]: On master: COMMIT
+[0m17:40:11.228801 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:40:11.228801 [debug] [MainThread]: On master: Close
+[0m17:40:11.235067 [debug] [Thread-1 (]: Began running node model.retail_ai_elt.dim_customers
+[0m17:40:11.236163 [info ] [Thread-1 (]: 1 of 2 START sql table model main.dim_customers ................................ [RUN]
+[0m17:40:11.237059 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.retail_ai_elt.dim_customers'
+[0m17:40:11.237059 [debug] [Thread-1 (]: Began compiling node model.retail_ai_elt.dim_customers
+[0m17:40:11.242608 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail_ai_elt.dim_customers"
+[0m17:40:11.244940 [debug] [Thread-1 (]: Began executing node model.retail_ai_elt.dim_customers
+[0m17:40:11.246994 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.dim_customers"
+[0m17:40:11.247994 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.dim_customers"} */
+select database_name, type from duckdb_databases()
+[0m17:40:11.247994 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:40:11.248994 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:40:11.251514 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.dim_customers"
+[0m17:40:11.251514 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.dim_customers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:40:11.263558 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m17:40:11.330180 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail_ai_elt.dim_customers"
+[0m17:40:11.362768 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.dim_customers"
+[0m17:40:11.362768 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: BEGIN
+[0m17:40:11.363779 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:40:11.364869 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.dim_customers"
+[0m17:40:11.365880 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.dim_customers"} */
+
+    
+
+    create  table
+      "warehouse"."main"."dim_customers__dbt_tmp"
+  
+    
+    as (
+      SELECT
+    customer_id,
+    masked_name,
+    email_hash,
+    city,
+    tier,
+    dbt_valid_from AS valid_from,
+    dbt_valid_to AS valid_to,
+    CASE WHEN dbt_valid_to IS NULL THEN TRUE ELSE FALSE END AS is_current
+FROM "warehouse"."main"."snap_customers"
+    );
+    
+  
+[0m17:40:11.370891 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m17:40:11.380146 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.dim_customers"
+[0m17:40:11.380146 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.dim_customers"} */
+alter table "warehouse"."main"."dim_customers__dbt_tmp" rename to "dim_customers"
+[0m17:40:11.382160 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:40:11.410675 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: COMMIT
+[0m17:40:11.411676 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.dim_customers"
+[0m17:40:11.412675 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: COMMIT
+[0m17:40:11.416025 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:40:11.422025 [debug] [Thread-1 (]: Using duckdb connection "model.retail_ai_elt.dim_customers"
+[0m17:40:11.422025 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.dim_customers"} */
+
+      drop table if exists "warehouse"."main"."dim_customers__dbt_backup" cascade
+    
+[0m17:40:11.423027 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:40:11.427025 [debug] [Thread-1 (]: On model.retail_ai_elt.dim_customers: Close
+[0m17:40:11.431092 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016757B85A60>]}
+[0m17:40:11.431607 [info ] [Thread-1 (]: 1 of 2 OK created sql table model main.dim_customers ........................... [[32mOK[0m in 0.19s]
+[0m17:40:11.432620 [debug] [Thread-1 (]: Finished running node model.retail_ai_elt.dim_customers
+[0m17:40:11.433617 [debug] [Thread-3 (]: Began running node model.retail_ai_elt.fact_orders
+[0m17:40:11.434617 [info ] [Thread-3 (]: 2 of 2 START sql table model main.fact_orders .................................. [RUN]
+[0m17:40:11.435618 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.retail_ai_elt.fact_orders'
+[0m17:40:11.436621 [debug] [Thread-3 (]: Began compiling node model.retail_ai_elt.fact_orders
+[0m17:40:11.438620 [debug] [Thread-3 (]: Writing injected SQL for node "model.retail_ai_elt.fact_orders"
+[0m17:40:11.439617 [debug] [Thread-3 (]: Began executing node model.retail_ai_elt.fact_orders
+[0m17:40:11.446641 [debug] [Thread-3 (]: Writing runtime sql for node "model.retail_ai_elt.fact_orders"
+[0m17:40:11.448641 [debug] [Thread-3 (]: Using duckdb connection "model.retail_ai_elt.fact_orders"
+[0m17:40:11.449641 [debug] [Thread-3 (]: On model.retail_ai_elt.fact_orders: BEGIN
+[0m17:40:11.450640 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m17:40:11.451642 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:40:11.452642 [debug] [Thread-3 (]: Using duckdb connection "model.retail_ai_elt.fact_orders"
+[0m17:40:11.452642 [debug] [Thread-3 (]: On model.retail_ai_elt.fact_orders: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.fact_orders"} */
+
+    
+
+    create  table
+      "warehouse"."main"."fact_orders__dbt_tmp"
+  
+    
+    as (
+      SELECT
+    o.order_id,
+    o.customer_id,
+    c.city AS customer_city,
+    c.tier AS customer_tier,
+    o.product_name,
+    o.category,
+    o.amount,
+    CASE WHEN o.status = 'COMPLETED' THEN o.amount ELSE 0 END AS net_revenue,
+    o.order_date,
+    o.status
+FROM "warehouse"."main"."stg_orders" o
+LEFT JOIN "warehouse"."main"."dim_customers" c
+    ON o.customer_id = c.customer_id
+    AND c.is_current = TRUE
+    );
+    
+  
+[0m17:40:11.512966 [debug] [Thread-3 (]: SQL status: OK in 0.059 seconds
+[0m17:40:11.514986 [debug] [Thread-3 (]: Using duckdb connection "model.retail_ai_elt.fact_orders"
+[0m17:40:11.516006 [debug] [Thread-3 (]: On model.retail_ai_elt.fact_orders: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.fact_orders"} */
+alter table "warehouse"."main"."fact_orders__dbt_tmp" rename to "fact_orders"
+[0m17:40:11.516991 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:40:11.517995 [debug] [Thread-3 (]: On model.retail_ai_elt.fact_orders: COMMIT
+[0m17:40:11.518993 [debug] [Thread-3 (]: Using duckdb connection "model.retail_ai_elt.fact_orders"
+[0m17:40:11.518993 [debug] [Thread-3 (]: On model.retail_ai_elt.fact_orders: COMMIT
+[0m17:40:11.521050 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:40:11.522992 [debug] [Thread-3 (]: Using duckdb connection "model.retail_ai_elt.fact_orders"
+[0m17:40:11.522992 [debug] [Thread-3 (]: On model.retail_ai_elt.fact_orders: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "model.retail_ai_elt.fact_orders"} */
+
+      drop table if exists "warehouse"."main"."fact_orders__dbt_backup" cascade
+    
+[0m17:40:11.524021 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:40:11.526004 [debug] [Thread-3 (]: On model.retail_ai_elt.fact_orders: Close
+[0m17:40:11.526004 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '37765e5e-32c1-44c8-b6fd-ac9eac7bfdae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016757BB2EA0>]}
+[0m17:40:11.529031 [info ] [Thread-3 (]: 2 of 2 OK created sql table model main.fact_orders ............................. [[32mOK[0m in 0.09s]
+[0m17:40:11.530499 [debug] [Thread-3 (]: Finished running node model.retail_ai_elt.fact_orders
+[0m17:40:11.533046 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:11.534068 [debug] [MainThread]: On master: BEGIN
+[0m17:40:11.534068 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:40:11.535041 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:40:11.537044 [debug] [MainThread]: On master: COMMIT
+[0m17:40:11.537044 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:11.539112 [debug] [MainThread]: On master: COMMIT
+[0m17:40:11.540714 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:40:11.540714 [debug] [MainThread]: On master: Close
+[0m17:40:11.542724 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:40:11.542724 [debug] [MainThread]: Connection 'create_warehouse_main' was properly closed.
+[0m17:40:11.544141 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m17:40:11.544141 [debug] [MainThread]: Connection 'model.retail_ai_elt.dim_customers' was properly closed.
+[0m17:40:11.545152 [debug] [MainThread]: Connection 'model.retail_ai_elt.fact_orders' was properly closed.
+[0m17:40:11.546152 [info ] [MainThread]: 
+[0m17:40:11.547150 [info ] [MainThread]: Finished running 2 table models in 0 hours 0 minutes and 0.51 seconds (0.51s).
+[0m17:40:11.548150 [debug] [MainThread]: Command end result
+[0m17:40:11.712827 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:40:11.715401 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:40:11.718975 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:40:11.727985 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\run_results.json
+[0m17:40:11.727985 [info ] [MainThread]: 
+[0m17:40:11.728991 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:40:11.730011 [info ] [MainThread]: 
+[0m17:40:11.731255 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+[0m17:40:11.732776 [debug] [MainThread]: Command `dbt run` succeeded at 17:40:11.731764 after 3.55 seconds
+[0m17:40:11.732776 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016756785220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016752AFEB40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016757554A40>]}
+[0m17:40:11.732776 [debug] [MainThread]: Flushing usage events
+[0m17:40:13.855088 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:40:22.490159 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB522C8C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB7C057F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB78CCE60>]}
+
+
+============================== 17:40:22.496163 | 257653b4-53ce-4908-ae07-51fd67ef8697 ==============================
+[0m17:40:22.496163 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:40:22.496163 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'invocation_command': 'dbt test --profiles-dir .', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\harsh\\Desktop\\Seanergy\\Day19\\retail-ai-data-pipeline\\dbt_project\\logs'}
+[0m17:40:22.853267 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '257653b4-53ce-4908-ae07-51fd67ef8697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB9CEE6C0>]}
+[0m17:40:23.037099 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '257653b4-53ce-4908-ae07-51fd67ef8697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB7C822A0>]}
+[0m17:40:23.041113 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:40:23.294163 [debug] [MainThread]: checksum: d6ac38b2265a08b484678bb70582caba86f55cb391d5558e2105ce993e74482b, vars: {}, profile: retail_ai_elt, target: dev, version: 1.12.7
+[0m17:40:23.496301 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:40:23.497304 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:40:23.497304 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:40:23.507301 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '257653b4-53ce-4908-ae07-51fd67ef8697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADBA54E9C0>]}
+[0m17:40:23.689309 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:40:23.694249 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:40:23.743524 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:40:23.797804 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '257653b4-53ce-4908-ae07-51fd67ef8697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADBAABED50>]}
+[0m17:40:23.798805 [info ] [MainThread]: Found 4 models, 1 snapshot, 8 data tests, 2 sources, 512 macros
+[0m17:40:23.799312 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '257653b4-53ce-4908-ae07-51fd67ef8697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADBA7D8C80>]}
+[0m17:40:23.803456 [info ] [MainThread]: 
+[0m17:40:23.803456 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:40:23.805465 [info ] [MainThread]: 
+[0m17:40:23.806511 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:40:23.818230 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m17:40:23.902015 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:40:23.903014 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m17:40:23.903014 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:40:23.968504 [debug] [ThreadPool]: SQL status: OK in 0.065 seconds
+[0m17:40:23.968504 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:40:23.969504 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m17:40:23.978527 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m17:40:23.980520 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m17:40:23.981501 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m17:40:23.983315 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '257653b4-53ce-4908-ae07-51fd67ef8697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADBA35C470>]}
+[0m17:40:23.983315 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:23.983315 [debug] [MainThread]: On master: BEGIN
+[0m17:40:23.984362 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:40:23.984362 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:40:23.985346 [debug] [MainThread]: On master: COMMIT
+[0m17:40:23.985346 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:23.985346 [debug] [MainThread]: On master: COMMIT
+[0m17:40:23.986328 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:40:23.986328 [debug] [MainThread]: On master: Close
+[0m17:40:23.992038 [debug] [Thread-1 (]: Began running node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:23.992038 [debug] [Thread-2 (]: Began running node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:23.995042 [debug] [Thread-3 (]: Began running node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:23.993044 [info ] [Thread-1 (]: 1 of 8 START test assert_non_negative_revenue .................................. [RUN]
+[0m17:40:23.995042 [debug] [Thread-4 (]: Began running node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:23.996041 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.retail_ai_elt.assert_non_negative_revenue'
+[0m17:40:23.994044 [info ] [Thread-2 (]: 2 of 8 START test not_null_dim_customers_customer_id ........................... [RUN]
+[0m17:40:23.996041 [info ] [Thread-3 (]: 3 of 8 START test not_null_dim_customers_email_hash ............................ [RUN]
+[0m17:40:23.997039 [debug] [Thread-1 (]: Began compiling node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:23.997039 [info ] [Thread-4 (]: 4 of 8 START test not_null_fact_orders_customer_id ............................. [RUN]
+[0m17:40:23.998039 [debug] [Thread-2 (]: Acquiring new duckdb connection 'test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d'
+[0m17:40:23.998039 [debug] [Thread-3 (]: Acquiring new duckdb connection 'test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a'
+[0m17:40:24.004543 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail_ai_elt.assert_non_negative_revenue"
+[0m17:40:24.006543 [debug] [Thread-4 (]: Acquiring new duckdb connection 'test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc'
+[0m17:40:24.006543 [debug] [Thread-2 (]: Began compiling node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:24.007545 [debug] [Thread-3 (]: Began compiling node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:24.008544 [debug] [Thread-4 (]: Began compiling node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:24.032068 [debug] [Thread-2 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m17:40:24.039077 [debug] [Thread-3 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a"
+[0m17:40:24.046873 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc"
+[0m17:40:24.047852 [debug] [Thread-1 (]: Began executing node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:24.049888 [debug] [Thread-1 (]: Using duckdb connection "test.retail_ai_elt.assert_non_negative_revenue"
+[0m17:40:24.050855 [debug] [Thread-1 (]: On test.retail_ai_elt.assert_non_negative_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.assert_non_negative_revenue"} */
+select database_name, type from duckdb_databases()
+[0m17:40:24.050855 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:40:24.053854 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:40:24.055853 [debug] [Thread-1 (]: Using duckdb connection "test.retail_ai_elt.assert_non_negative_revenue"
+[0m17:40:24.055853 [debug] [Thread-1 (]: On test.retail_ai_elt.assert_non_negative_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.assert_non_negative_revenue"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:40:24.058370 [debug] [Thread-3 (]: Began executing node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:24.060516 [debug] [Thread-2 (]: Began executing node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:24.062530 [debug] [Thread-4 (]: Began executing node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:24.069527 [debug] [Thread-1 (]: SQL status: OK in 0.013 seconds
+[0m17:40:24.094045 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail_ai_elt.assert_non_negative_revenue"
+[0m17:40:24.095041 [debug] [Thread-4 (]: Writing runtime sql for node "test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc"
+[0m17:40:24.096547 [debug] [Thread-3 (]: Writing runtime sql for node "test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a"
+[0m17:40:24.097554 [debug] [Thread-2 (]: Writing runtime sql for node "test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m17:40:24.099942 [debug] [Thread-1 (]: Using duckdb connection "test.retail_ai_elt.assert_non_negative_revenue"
+[0m17:40:24.099942 [debug] [Thread-4 (]: Using duckdb connection "test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc"
+[0m17:40:24.101302 [debug] [Thread-1 (]: On test.retail_ai_elt.assert_non_negative_revenue: BEGIN
+[0m17:40:24.101302 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc: BEGIN
+[0m17:40:24.102314 [debug] [Thread-2 (]: Using duckdb connection "test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m17:40:24.102314 [debug] [Thread-3 (]: Using duckdb connection "test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a"
+[0m17:40:24.103310 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m17:40:24.103310 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:40:24.104311 [debug] [Thread-2 (]: On test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d: BEGIN
+[0m17:40:24.105768 [debug] [Thread-3 (]: On test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a: BEGIN
+[0m17:40:24.106309 [debug] [Thread-1 (]: Using duckdb connection "test.retail_ai_elt.assert_non_negative_revenue"
+[0m17:40:24.106309 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m17:40:24.106309 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m17:40:24.107309 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m17:40:24.107309 [debug] [Thread-1 (]: On test.retail_ai_elt.assert_non_negative_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.assert_non_negative_revenue"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  SELECT order_id, net_revenue
+FROM "warehouse"."main"."fact_orders"
+WHERE net_revenue < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.108271 [debug] [Thread-4 (]: Using duckdb connection "test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc"
+[0m17:40:24.108271 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:40:24.109316 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:40:24.110291 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from "warehouse"."main"."fact_orders"
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.110291 [debug] [Thread-2 (]: Using duckdb connection "test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m17:40:24.111289 [debug] [Thread-3 (]: Using duckdb connection "test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a"
+[0m17:40:24.111289 [debug] [Thread-2 (]: On test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from "warehouse"."main"."dim_customers"
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.112743 [debug] [Thread-3 (]: On test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select email_hash
+from "warehouse"."main"."dim_customers"
+where email_hash is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.118067 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m17:40:24.118067 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m17:40:24.119008 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m17:40:24.119008 [debug] [Thread-2 (]: SQL status: OK in 0.006 seconds
+[0m17:40:24.123019 [debug] [Thread-3 (]: On test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a: ROLLBACK
+[0m17:40:24.125020 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc: ROLLBACK
+[0m17:40:24.127196 [debug] [Thread-1 (]: On test.retail_ai_elt.assert_non_negative_revenue: ROLLBACK
+[0m17:40:24.127196 [debug] [Thread-1 (]: On test.retail_ai_elt.assert_non_negative_revenue: Close
+[0m17:40:24.129203 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc: Close
+[0m17:40:24.129203 [debug] [Thread-3 (]: On test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a: Close
+[0m17:40:24.128206 [info ] [Thread-1 (]: 1 of 8 PASS assert_non_negative_revenue ........................................ [[32mPASS[0m in 0.13s]
+[0m17:40:24.131208 [debug] [Thread-2 (]: On test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d: ROLLBACK
+[0m17:40:24.132208 [info ] [Thread-4 (]: 4 of 8 PASS not_null_fact_orders_customer_id ................................... [[32mPASS[0m in 0.13s]
+[0m17:40:24.133754 [debug] [Thread-1 (]: Finished running node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:24.132745 [info ] [Thread-3 (]: 3 of 8 PASS not_null_dim_customers_email_hash .................................. [[32mPASS[0m in 0.13s]
+[0m17:40:24.134210 [debug] [Thread-4 (]: Finished running node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:24.134210 [debug] [Thread-1 (]: Began running node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:24.135227 [debug] [Thread-2 (]: On test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d: Close
+[0m17:40:24.135753 [debug] [Thread-3 (]: Finished running node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:24.136382 [debug] [Thread-4 (]: Began running node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:24.136821 [info ] [Thread-1 (]: 5 of 8 START test not_null_fact_orders_net_revenue ............................. [RUN]
+[0m17:40:24.137838 [debug] [Thread-3 (]: Began running node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:24.137838 [info ] [Thread-2 (]: 2 of 8 PASS not_null_dim_customers_customer_id ................................. [[32mPASS[0m in 0.14s]
+[0m17:40:24.139842 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.assert_non_negative_revenue, now test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f)
+[0m17:40:24.138839 [info ] [Thread-4 (]: 6 of 8 START test not_null_fact_orders_order_id ................................ [RUN]
+[0m17:40:24.140838 [debug] [Thread-2 (]: Finished running node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:24.140838 [info ] [Thread-3 (]: 7 of 8 START test relationships_fact_orders_customer_id__customer_id__ref_dim_customers_  [RUN]
+[0m17:40:24.143847 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a, now test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b)
+[0m17:40:24.143847 [debug] [Thread-3 (]: Began compiling node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:24.141838 [debug] [Thread-1 (]: Began compiling node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:24.141838 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc, now test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0)
+[0m17:40:24.142845 [debug] [Thread-2 (]: Began running node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:24.173878 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f"
+[0m17:40:24.191972 [debug] [Thread-3 (]: Writing injected SQL for node "test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b"
+[0m17:40:24.191972 [debug] [Thread-4 (]: Began compiling node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:24.204494 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0"
+[0m17:40:24.192969 [info ] [Thread-2 (]: 8 of 8 START test unique_fact_orders_order_id .................................. [RUN]
+[0m17:40:24.206493 [debug] [Thread-1 (]: Began executing node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:24.215512 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f"
+[0m17:40:24.216513 [debug] [Thread-3 (]: Began executing node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:24.208494 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d, now test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064)
+[0m17:40:24.221522 [debug] [Thread-3 (]: Writing runtime sql for node "test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b"
+[0m17:40:24.223453 [debug] [Thread-2 (]: Began compiling node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:24.224464 [debug] [Thread-4 (]: Began executing node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:24.241976 [debug] [Thread-2 (]: Writing injected SQL for node "test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064"
+[0m17:40:24.246396 [debug] [Thread-4 (]: Writing runtime sql for node "test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0"
+[0m17:40:24.247397 [debug] [Thread-3 (]: Using duckdb connection "test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b"
+[0m17:40:24.248396 [debug] [Thread-3 (]: On test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b: BEGIN
+[0m17:40:24.249396 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:40:24.250395 [debug] [Thread-1 (]: Using duckdb connection "test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f"
+[0m17:40:24.251396 [debug] [Thread-4 (]: Using duckdb connection "test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0"
+[0m17:40:24.251396 [debug] [Thread-2 (]: Began executing node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:24.253506 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m17:40:24.254516 [debug] [Thread-1 (]: On test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f: BEGIN
+[0m17:40:24.259564 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:40:24.255515 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0: BEGIN
+[0m17:40:24.260617 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:40:24.257556 [debug] [Thread-2 (]: Writing runtime sql for node "test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064"
+[0m17:40:24.258563 [debug] [Thread-3 (]: Using duckdb connection "test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b"
+[0m17:40:24.262626 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:40:24.262626 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:40:24.264625 [debug] [Thread-3 (]: On test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select customer_id as from_field
+    from "warehouse"."main"."fact_orders"
+    where customer_id is not null
+),
+
+parent as (
+    select customer_id as to_field
+    from "warehouse"."main"."dim_customers"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.265625 [debug] [Thread-1 (]: Using duckdb connection "test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f"
+[0m17:40:24.266626 [debug] [Thread-4 (]: Using duckdb connection "test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0"
+[0m17:40:24.267633 [debug] [Thread-2 (]: Using duckdb connection "test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064"
+[0m17:40:24.268637 [debug] [Thread-1 (]: On test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select net_revenue
+from "warehouse"."main"."fact_orders"
+where net_revenue is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.269633 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "warehouse"."main"."fact_orders"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.270635 [debug] [Thread-2 (]: On test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064: BEGIN
+[0m17:40:24.271635 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:40:24.273636 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:40:24.273636 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:40:24.274635 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m17:40:24.276635 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0: ROLLBACK
+[0m17:40:24.277634 [debug] [Thread-1 (]: On test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f: ROLLBACK
+[0m17:40:24.278635 [debug] [Thread-3 (]: SQL status: OK in 0.010 seconds
+[0m17:40:24.278635 [debug] [Thread-2 (]: Using duckdb connection "test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064"
+[0m17:40:24.279633 [debug] [Thread-2 (]: On test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "node_id": "test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from "warehouse"."main"."fact_orders"
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:40:24.281632 [debug] [Thread-3 (]: On test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b: ROLLBACK
+[0m17:40:24.281632 [debug] [Thread-1 (]: On test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f: Close
+[0m17:40:24.282631 [debug] [Thread-4 (]: On test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0: Close
+[0m17:40:24.284145 [debug] [Thread-3 (]: On test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b: Close
+[0m17:40:24.283136 [info ] [Thread-1 (]: 5 of 8 PASS not_null_fact_orders_net_revenue ................................... [[32mPASS[0m in 0.14s]
+[0m17:40:24.286142 [debug] [Thread-1 (]: Finished running node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:24.284145 [info ] [Thread-4 (]: 6 of 8 PASS not_null_fact_orders_order_id ...................................... [[32mPASS[0m in 0.14s]
+[0m17:40:24.287143 [debug] [Thread-4 (]: Finished running node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:24.285144 [info ] [Thread-3 (]: 7 of 8 PASS relationships_fact_orders_customer_id__customer_id__ref_dim_customers_  [[32mPASS[0m in 0.14s]
+[0m17:40:24.288144 [debug] [Thread-3 (]: Finished running node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:24.292142 [debug] [Thread-2 (]: SQL status: OK in 0.009 seconds
+[0m17:40:24.294662 [debug] [Thread-2 (]: On test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064: ROLLBACK
+[0m17:40:24.295664 [debug] [Thread-2 (]: On test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064: Close
+[0m17:40:24.295664 [info ] [Thread-2 (]: 8 of 8 PASS unique_fact_orders_order_id ........................................ [[32mPASS[0m in 0.09s]
+[0m17:40:24.296663 [debug] [Thread-2 (]: Finished running node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:24.299663 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:24.300663 [debug] [MainThread]: On master: BEGIN
+[0m17:40:24.300663 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:40:24.301662 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:40:24.301662 [debug] [MainThread]: On master: COMMIT
+[0m17:40:24.301662 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:40:24.301662 [debug] [MainThread]: On master: COMMIT
+[0m17:40:24.302661 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:40:24.302661 [debug] [MainThread]: On master: Close
+[0m17:40:24.303660 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:40:24.303660 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m17:40:24.303660 [debug] [MainThread]: Connection 'test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f' was properly closed.
+[0m17:40:24.303660 [debug] [MainThread]: Connection 'test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064' was properly closed.
+[0m17:40:24.304661 [debug] [MainThread]: Connection 'test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b' was properly closed.
+[0m17:40:24.304661 [debug] [MainThread]: Connection 'test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0' was properly closed.
+[0m17:40:24.305670 [info ] [MainThread]: 
+[0m17:40:24.306663 [info ] [MainThread]: Finished running 8 data tests in 0 hours 0 minutes and 0.50 seconds (0.50s).
+[0m17:40:24.309661 [debug] [MainThread]: Command end result
+[0m17:40:24.356054 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:40:24.360292 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:40:24.365301 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:40:24.373308 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\run_results.json
+[0m17:40:24.374666 [info ] [MainThread]: 
+[0m17:40:24.374666 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:40:24.375673 [info ] [MainThread]: 
+[0m17:40:24.376672 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=8
+[0m17:40:24.378673 [debug] [MainThread]: Command `dbt test` succeeded at 17:40:24.378673 after 2.07 seconds
+[0m17:40:24.379673 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB7E00B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB78B54F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADB78B5520>]}
+[0m17:40:24.379673 [debug] [MainThread]: Flushing usage events
+[0m17:40:25.917667 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:40:43.548148 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D4B4E2D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D7407AA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D8FE3E60>]}
+
+
+============================== 17:40:43.552667 | fd447f50-646a-4bc7-b602-c970012e46d8 ==============================
+[0m17:40:43.552667 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:40:43.553684 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt docs generate --profiles-dir .', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\harsh\\Desktop\\Seanergy\\Day19\\retail-ai-data-pipeline\\dbt_project\\logs'}
+[0m17:40:43.908665 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fd447f50-646a-4bc7-b602-c970012e46d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D4C9B710>]}
+[0m17:40:44.080660 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'fd447f50-646a-4bc7-b602-c970012e46d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D4E29A90>]}
+[0m17:40:44.085549 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:40:44.335486 [debug] [MainThread]: checksum: d6ac38b2265a08b484678bb70582caba86f55cb391d5558e2105ce993e74482b, vars: {}, profile: retail_ai_elt, target: dev, version: 1.12.7
+[0m17:40:44.533960 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:40:44.533960 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:40:44.534960 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:40:44.546378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'fd447f50-646a-4bc7-b602-c970012e46d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D91F75F0>]}
+[0m17:40:44.657925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'fd447f50-646a-4bc7-b602-c970012e46d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D9A10EF0>]}
+[0m17:40:44.660144 [info ] [MainThread]: Found 4 models, 1 snapshot, 8 data tests, 2 sources, 512 macros
+[0m17:40:44.661154 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'fd447f50-646a-4bc7-b602-c970012e46d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D75D9580>]}
+[0m17:40:44.663152 [info ] [MainThread]: 
+[0m17:40:44.664350 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:40:44.664943 [info ] [MainThread]: 
+[0m17:40:44.665961 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:40:44.674969 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m17:40:44.769845 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:40:44.769845 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m17:40:44.769845 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:40:44.812218 [debug] [ThreadPool]: SQL status: OK in 0.042 seconds
+[0m17:40:44.812218 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m17:40:44.812218 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m17:40:44.819744 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m17:40:44.822447 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m17:40:44.822447 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m17:40:44.824541 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'fd447f50-646a-4bc7-b602-c970012e46d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D9857890>]}
+[0m17:40:44.830442 [debug] [Thread-1 (]: Began running node model.retail_ai_elt.stg_customers
+[0m17:40:44.831951 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.retail_ai_elt.stg_customers'
+[0m17:40:44.831951 [debug] [Thread-1 (]: Began compiling node model.retail_ai_elt.stg_customers
+[0m17:40:44.838050 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail_ai_elt.stg_customers"
+[0m17:40:44.838050 [debug] [Thread-2 (]: Began running node model.retail_ai_elt.stg_orders
+[0m17:40:44.838961 [debug] [Thread-2 (]: Acquiring new duckdb connection 'model.retail_ai_elt.stg_orders'
+[0m17:40:44.839963 [debug] [Thread-2 (]: Began compiling node model.retail_ai_elt.stg_orders
+[0m17:40:44.843962 [debug] [Thread-2 (]: Writing injected SQL for node "model.retail_ai_elt.stg_orders"
+[0m17:40:44.843962 [debug] [Thread-1 (]: Began executing node model.retail_ai_elt.stg_customers
+[0m17:40:44.846483 [debug] [Thread-1 (]: Finished running node model.retail_ai_elt.stg_customers
+[0m17:40:44.846483 [debug] [Thread-2 (]: Began executing node model.retail_ai_elt.stg_orders
+[0m17:40:44.847960 [debug] [Thread-2 (]: Finished running node model.retail_ai_elt.stg_orders
+[0m17:40:44.847960 [debug] [Thread-4 (]: Began running node snapshot.retail_ai_elt.snap_customers
+[0m17:40:44.849075 [debug] [Thread-4 (]: Acquiring new duckdb connection 'snapshot.retail_ai_elt.snap_customers'
+[0m17:40:44.849075 [debug] [Thread-4 (]: Began compiling node snapshot.retail_ai_elt.snap_customers
+[0m17:40:44.852084 [debug] [Thread-4 (]: Writing injected SQL for node "snapshot.retail_ai_elt.snap_customers"
+[0m17:40:44.853177 [debug] [Thread-4 (]: Began executing node snapshot.retail_ai_elt.snap_customers
+[0m17:40:44.854413 [debug] [Thread-4 (]: Finished running node snapshot.retail_ai_elt.snap_customers
+[0m17:40:44.855426 [debug] [Thread-1 (]: Began running node model.retail_ai_elt.dim_customers
+[0m17:40:44.856423 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail_ai_elt.stg_customers, now model.retail_ai_elt.dim_customers)
+[0m17:40:44.856423 [debug] [Thread-1 (]: Began compiling node model.retail_ai_elt.dim_customers
+[0m17:40:44.858427 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail_ai_elt.dim_customers"
+[0m17:40:44.859427 [debug] [Thread-1 (]: Began executing node model.retail_ai_elt.dim_customers
+[0m17:40:44.860868 [debug] [Thread-1 (]: Finished running node model.retail_ai_elt.dim_customers
+[0m17:40:44.861879 [debug] [Thread-3 (]: Began running node model.retail_ai_elt.fact_orders
+[0m17:40:44.862877 [debug] [Thread-4 (]: Began running node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:44.863209 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.retail_ai_elt.fact_orders'
+[0m17:40:44.863209 [debug] [Thread-2 (]: Began running node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:44.864229 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly snapshot.retail_ai_elt.snap_customers, now test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d)
+[0m17:40:44.865193 [debug] [Thread-3 (]: Began compiling node model.retail_ai_elt.fact_orders
+[0m17:40:44.865193 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.retail_ai_elt.stg_orders, now test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a)
+[0m17:40:44.865193 [debug] [Thread-4 (]: Began compiling node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:44.868211 [debug] [Thread-3 (]: Writing injected SQL for node "model.retail_ai_elt.fact_orders"
+[0m17:40:44.868665 [debug] [Thread-2 (]: Began compiling node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:44.883194 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m17:40:44.889100 [debug] [Thread-2 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a"
+[0m17:40:44.890086 [debug] [Thread-3 (]: Began executing node model.retail_ai_elt.fact_orders
+[0m17:40:44.891138 [debug] [Thread-3 (]: Finished running node model.retail_ai_elt.fact_orders
+[0m17:40:44.892153 [debug] [Thread-2 (]: Began executing node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:44.894015 [debug] [Thread-4 (]: Began executing node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:44.894015 [debug] [Thread-1 (]: Began running node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:44.895371 [debug] [Thread-2 (]: Finished running node test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a
+[0m17:40:44.895371 [debug] [Thread-3 (]: Began running node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:44.896379 [debug] [Thread-4 (]: Finished running node test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m17:40:44.896379 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail_ai_elt.dim_customers, now test.retail_ai_elt.assert_non_negative_revenue)
+[0m17:40:44.897379 [debug] [Thread-2 (]: Began running node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:44.897379 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.retail_ai_elt.fact_orders, now test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc)
+[0m17:40:44.897379 [debug] [Thread-4 (]: Began running node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:44.898379 [debug] [Thread-1 (]: Began compiling node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:44.899379 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.not_null_dim_customers_email_hash.ae0c23860a, now test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f)
+[0m17:40:44.899379 [debug] [Thread-3 (]: Began compiling node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:44.900379 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.not_null_dim_customers_customer_id.dd91cd1c8d, now test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0)
+[0m17:40:44.901381 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail_ai_elt.assert_non_negative_revenue"
+[0m17:40:44.902381 [debug] [Thread-2 (]: Began compiling node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:44.908387 [debug] [Thread-3 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc"
+[0m17:40:44.908387 [debug] [Thread-4 (]: Began compiling node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:44.916401 [debug] [Thread-2 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f"
+[0m17:40:44.923667 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0"
+[0m17:40:44.924660 [debug] [Thread-1 (]: Began executing node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:44.925662 [debug] [Thread-1 (]: Finished running node test.retail_ai_elt.assert_non_negative_revenue
+[0m17:40:44.926832 [debug] [Thread-1 (]: Began running node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:44.927842 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.assert_non_negative_revenue, now test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b)
+[0m17:40:44.927842 [debug] [Thread-1 (]: Began compiling node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:44.928840 [debug] [Thread-3 (]: Began executing node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:44.952678 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b"
+[0m17:40:44.952678 [debug] [Thread-2 (]: Began executing node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:44.953665 [debug] [Thread-3 (]: Finished running node test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc
+[0m17:40:44.954665 [debug] [Thread-4 (]: Began executing node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:44.958171 [debug] [Thread-2 (]: Finished running node test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f
+[0m17:40:44.958171 [debug] [Thread-3 (]: Began running node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:44.959179 [debug] [Thread-1 (]: Began executing node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:44.960683 [debug] [Thread-4 (]: Finished running node test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0
+[0m17:40:44.961692 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.retail_ai_elt.not_null_fact_orders_customer_id.9c2270d0dc, now test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064)
+[0m17:40:44.962693 [debug] [Thread-1 (]: Finished running node test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b
+[0m17:40:44.962693 [debug] [Thread-3 (]: Began compiling node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:44.970567 [debug] [Thread-3 (]: Writing injected SQL for node "test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064"
+[0m17:40:44.985181 [debug] [Thread-3 (]: Began executing node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:44.986428 [debug] [Thread-3 (]: Finished running node test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064
+[0m17:40:44.988805 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:40:44.989310 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m17:40:44.989815 [debug] [MainThread]: Connection 'test.retail_ai_elt.relationships_fact_orders_customer_id__customer_id__ref_dim_customers_.990af5a19b' was properly closed.
+[0m17:40:44.989815 [debug] [MainThread]: Connection 'test.retail_ai_elt.not_null_fact_orders_net_revenue.47f7ebb23f' was properly closed.
+[0m17:40:44.990826 [debug] [MainThread]: Connection 'test.retail_ai_elt.not_null_fact_orders_order_id.6ba6d3f0a0' was properly closed.
+[0m17:40:44.990826 [debug] [MainThread]: Connection 'test.retail_ai_elt.unique_fact_orders_order_id.93a68b4064' was properly closed.
+[0m17:40:44.993833 [debug] [MainThread]: Command end result
+[0m17:40:45.170428 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:40:45.173431 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:40:45.215562 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:40:45.223075 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\run_results.json
+[0m17:40:45.486590 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m17:40:45.488086 [info ] [MainThread]: Building catalog
+[0m17:40:45.504788 [debug] [ThreadPool]: Acquiring new duckdb connection 'warehouse.information_schema'
+[0m17:40:45.520491 [debug] [ThreadPool]: Using duckdb connection "warehouse.information_schema"
+[0m17:40:45.521582 [debug] [ThreadPool]: On warehouse.information_schema: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail_ai_elt", "target_name": "dev", "connection_name": "warehouse.information_schema"} */
+
+    
+    with tables as (
+      select *
+    from (
+        select
+            t.database_name as table_database,
+            t.schema_name as table_schema,
+            t.table_name as table_name,
+            'BASE TABLE' as table_type,
+            t.comment as table_comment
+        from duckdb_tables() t
+        where upper(t.database_name) = upper('warehouse')
+
+        union all
+
+        select
+            v.database_name as table_database,
+            v.schema_name as table_schema,
+            v.view_name as table_name,
+            'VIEW' as table_type,
+            v.comment as table_comment
+        from duckdb_views() v
+        where upper(v.database_name) = upper('warehouse')
+    ) catalog_tables
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('raw_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('raw_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('dim_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('snap_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fact_orders')
+                ))
+    
+    ),
+    columns as (
+      select *
+    from (
+        select
+            c.database_name as table_database,
+            c.schema_name as table_schema,
+            c.table_name as table_name,
+            c.column_name as column_name,
+            c.column_index as column_index,
+            c.data_type as column_type,
+            c.comment as column_comment
+        from duckdb_columns() c
+        where upper(c.database_name) = upper('warehouse')
+    ) catalog_columns
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('raw_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('raw_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('dim_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('snap_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fact_orders')
+                ))
+    
+    )
+    select
+        tables.table_database,
+        tables.table_schema,
+        tables.table_name,
+        tables.table_type,
+        tables.table_comment,
+        columns.column_name,
+        columns.column_index,
+        columns.column_type,
+        columns.column_comment,
+        null as table_owner
+    from tables
+    join columns using (table_database, table_schema, table_name)
+    order by table_schema, table_name, column_index
+  
+  
+[0m17:40:45.522496 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:40:45.548688 [debug] [ThreadPool]: SQL status: OK in 0.026 seconds
+[0m17:40:45.552804 [debug] [ThreadPool]: On warehouse.information_schema: Close
+[0m17:40:45.569915 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\catalog.json
+[0m17:40:45.616334 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\manifest.json
+[0m17:40:45.621867 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\semantic_manifest.json
+[0m17:40:45.624864 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\osi_document.json
+[0m17:40:45.625867 [info ] [MainThread]: Catalog written to C:\Users\harsh\Desktop\Seanergy\Day19\retail-ai-data-pipeline\dbt_project\target\catalog.json
+[0m17:40:45.627866 [debug] [MainThread]: Command `dbt docs generate` succeeded at 17:40:45.626865 after 2.26 seconds
+[0m17:40:45.627866 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m17:40:45.628868 [debug] [MainThread]: Connection 'warehouse.information_schema' was properly closed.
+[0m17:40:45.628868 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D4B4E2D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D6E05970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7D9BD6240>]}
+[0m17:40:45.629866 [debug] [MainThread]: Flushing usage events
+[0m17:40:47.192392 [debug] [MainThread]: An error was encountered while trying to flush usage events
