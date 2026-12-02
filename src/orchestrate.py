@@ -23,13 +23,13 @@ def task_ingest():
 @task(retries=2, retry_delay_seconds=3, on_failure=[alert_on_failure])
 def task_dbt_build():
     cmds = [
+        ["dbt", "run", "--select", "staging", "--profiles-dir", "."],
         ["dbt", "snapshot", "--profiles-dir", "."],
-        ["dbt", "run", "--profiles-dir", "."],
+        ["dbt", "run", "--select", "marts", "--profiles-dir", "."],
         ["dbt", "test", "--profiles-dir", "."],
     ]
     for cmd in cmds:
         subprocess.run(cmd, cwd="dbt_project", check=True)
-
 @task(retries=1, on_failure=[alert_on_failure])
 def task_rag_index():
     score = build_and_evaluate_rag()

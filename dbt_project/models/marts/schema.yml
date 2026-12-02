@@ -23,9 +23,9 @@ models:
         tests:
           - not_null
           - relationships:
-            arguments:
-              to: ref('dim_customers')
-              field: customer_id
+              arguments:
+                to: ref('dim_customers')
+                field: customer_id
       - name: net_revenue
         description: "Recognized revenue (0 for returned/cancelled orders)."
         tests: [not_null]
